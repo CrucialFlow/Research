@@ -7,40 +7,109 @@ where appropriate -->
 
 # [Crucial Flow Research](https://crucialflow.com/research)
 
-Projects include mathematics and computer algebra research for differential geometric algebras, with an interest in aerospace engineering applications.
-Foundations of the open source free software Grassmann.jl are based on differential geometric algebra and developed in the Julia language.
-Interests include applications of Grassmann.jl software to explore relationships between quantum computing, number theory, geometric flows, aeroacoustics, relativity, optics, and electrical engineering.
+Michael Reed is a mathematical scientist and computational language designer who created [Grassmann.jl](https://github.com/chakravala/Grassmann.jl), [Cartan.jl](https://github.com/chakravala/Cartan.jl), and the Unified System of Quantities (USQ) for physics implemented in the [UnitSystems.jl](https://github.com/chakravala/UnitSystems.jl) project.
+His background is based on experience with signal processing, aerospace engineering, mathematical analysis, category theory, differential geometric algebra.
 
 \tableofcontents <!-- you can use \toc as well -->
 
 <!-- ![research.jpg](/img/CFR-Desktop-1080-Compresssed.jpg) -->
 
-Sponsor this at [liberapay](https://liberapay.com/chakravala), [GitHub Sponsors](https://github.com/sponsors/chakravala), [Patreon](https://patreon.com/dreamscatter), or [Bandcamp](https://music.crucialflow.com); also available as part of the [Tidelift](https://tidelift.com/funding/github/julia/Grassmann) Subscription.
+Sponsor this at [liberapay](https://liberapay.com/chakravala), [GitHub Sponsors](https://github.com/sponsors/chakravala), [Patreon](https://patreon.com/dreamscatter), or [Lulu](https://lulu.com/spotlight/chakravala).
 
 @@img-small ![Grassmann.jl](/assets/grassmann.png) @@
 
 ## [Grassmann.jl](https://github.com/chakravala/Grassmann.jl)
 
-*Leibniz-Grassmann-Clifford differential geometric algebra / multivector simplicial complex*
+*⟨Grassmann-Clifford-Hodge⟩ multilinear differential geometric algebra*
 
 @@img-small [![DOI](https://zenodo.org/badge/101519786.svg)](https://zenodo.org/badge/latestdoi/101519786) @@
 
 @@right [![GitHub stars](https://img.shields.io/github/stars/chakravala/Grassmann.jl?style=social)](https://github.com/chakravala/Grassmann.jl/stargazers)
-[![YouTube](https://img.shields.io/badge/JuliaCon%202019-YouTube-red)](https://www.youtube.com/watch?v=eQjDN0JQ6-s)
-[![DropBox](https://img.shields.io/badge/download_PDF-DropBox-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=grassmann-juliacon-2019.pdf)
-![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/chakravala/Grassmann.jl)
-[![Docs Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://grassmann.crucialflow.com/stable)
+[![JuliaCon 2019](https://img.shields.io/badge/JuliaCon-2019-red)](https://www.youtube.com/watch?v=eQjDN0JQ6-s)
+[![Grassmann.jl YouTube](https://img.shields.io/badge/Grassmann.jl-YouTube-red)](https://youtu.be/worMICG1MaI)
+[![PDF 2019](https://img.shields.io/badge/PDF-2019-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=grassmann-juliacon-2019.pdf)
+[![PDF 2021](https://img.shields.io/badge/PDF-2021-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=differential-geometric-algebra-2021.pdf)
+[![PDF 2025](https://img.shields.io/badge/PDF-2025-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=grassmann-cartan-2025.pdf)
+[![Hardcover 2025](https://img.shields.io/badge/Hardcover-2025-blue.svg)](https://www.lulu.com/shop/michael-reed/principal-differential-geometric-algebra/hardcover/product-kv6n8j8.html)
+[![Paperback 2025](https://img.shields.io/badge/Paperback-2025-blue.svg)](https://www.lulu.com/shop/michael-reed/principal-differential-geometric-algebra/paperback/product-yvk7zqr.html)
 [![Docs Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://grassmann.crucialflow.com/dev)
-[![Gitter](https://badges.gitter.im/Grassmann-jl/community.svg)](https://gitter.im/Grassmann-jl/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-[![BiVector](https://img.shields.io/badge/bivector.net-Discourse-blueviolet)](https://bivector.net) @@
+![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/chakravala/Grassmann.jl) @@
 
-The [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) package provides tools for doing computations based on multi-linear algebra, differential geometry, and spin groups using the extended tensor algebra known as Leibniz-Grassmann-Clifford-Hestenes geometric algebra.
-Combinatorial products include `∧, ∨, ⋅, *, ⋆, ', ~, d, ∂` (which are the exterior, regressive, inner, and geometric products; along with the Hodge star, adjoint, reversal, differential and boundary operators).
-The kernelized operations are built up from composite sparse tensor products and Hodge duality, with high dimensional support for up to 62 indices using staged caching and precompilation. Code generation enables concise yet highly extensible definitions.
-The [DirectSum.jl](https://github.com/chakravala/DirectSum.jl) multivector parametric type polymorphism is based on tangent bundle vector spaces and conformal projective geometry to make the dispatch highly extensible for many applications.
+The [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) package provides tools for computations based on multi-linear algebra and spin groups using the extended geometric algebra known as Grassmann-Clifford-Hodge algebra.
+Algebra operations include exterior, regressive, inner, and geometric, along with the Hodge star and boundary operators.
+Code generation enables concise usage of the algebra syntax.
+[DirectSum.jl](https://github.com/chakravala/DirectSum.jl) multivector parametric type polymorphism is based on tangent vector spaces and conformal projective geometry.
 Additionally, the universal interoperability between different sub-algebras is enabled by [AbstractTensors.jl](https://github.com/chakravala/AbstractTensors.jl), on which the type system is built.
+The design is based on `TensorAlgebra{V}` abstract type interoperability from *AbstractTensors.jl* with a `K`-module type parameter `V` from *DirectSum.jl*.
+Abstract vector space type operations happen at compile-time, resulting in a differential geometric algebra of multivectors.
+
+* Michael Reed, [Principal Differential Geometric Algebra: compute using Grassmann.jl, Cartan.jl](https://www.lulu.com/shop/michael-reed/principal-differential-geometric-algebra/hardcover/product-kv6n8j8.html) (Hardcover, 2025)
+* Michael Reed, [Principal Differential Geometric Algebra: compute using Grassmann.jl, Cartan.jl](https://www.lulu.com/shop/michael-reed/principal-differential-geometric-algebra/paperback/product-yvk7zqr.html) (Paperback, 2025)
+
+```
+   ____  ____    ____   _____  _____ ___ ___   ____  ____   ____
+  /    T|    \  /    T / ___/ / ___/|   T   T /    T|    \ |    \
+ Y   __j|  D  )Y  o  |(   \_ (   \_ | _   _ |Y  o  ||  _  Y|  _  Y
+ |  T  ||    / |     | \__  T \__  T|  \_/  ||     ||  |  ||  |  |
+ |  l_ ||    \ |  _  | /  \ | /  \ ||   |   ||  _  ||  |  ||  |  |
+ |     ||  .  Y|  |  | \    | \    ||   |   ||  |  ||  |  ||  |  |
+ l___,_jl__j\_jl__j__j  \___j  \___jl___j___jl__j__jl__j__jl__j__j
+```
 
 ![img/wave.png](/img/wave.png)
+
+## [Cartan.jl](https://github.com/chakravala/Cartan.jl)
+
+@@img-small [![DOI](https://zenodo.org/badge/673606851.svg)](https://zenodo.org/badge/latestdoi/673606851) @@
+
+@@right [![GitHub stars](https://img.shields.io/github/stars/chakravala/Cartan.jl?style=social)](https://github.com/chakravala/Cartan.jl/stargazers)
+[![PDF 2021](https://img.shields.io/badge/PDF-2021-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=differential-geometric-algebra-2021.pdf)
+[![PDF 2025](https://img.shields.io/badge/PDF-2025-blue.svg)](https://www.dropbox.com/sh/tphh6anw0qwija4/AAACiaXig5djrLVAKLPFmGV-a/Geometric-Algebra?preview=grassmann-cartan-2025.pdf)
+[![Docs Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://cartan.crucialflow.com)
+![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/chakravala/Cartan.jl) @@
+
+*Cartan.jl* introduces a pioneering unified numerical framework for comprehensive differential geometric algebra, purpose-built for the formulation and solution of partial differential equations on manifolds with non-trivial topological structure and [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) algebra.
+Written in Julia, [Cartan.jl](https://github.com/chakravala/Cartan.jl) unifies differential geometry, geometric algebra, and tensor calculus with support for fiber product topology; enabling directly executable generalized treatment of geometric PDEs over grids, meshes, and simplicial decompositions.
+
+The system supports intrinsic formulations of differential operators (including the exterior derivative, codifferential, Lie derivative, interior product, and Hodge star) using a coordinate-free algebraic language grounded in Grassmann-Cartan multivector theory.
+Its core architecture accomodates numerical representations of principal G-fiber bundles, product manifolds, and submanifold immersion, providing native support for PDE models defined on structured or unstructured domains.
+
+*Cartan.jl* integrates naturally with simplex-based finite element exterior calculus, allowing for geometrical discretizations of field theories and conservation laws.
+With its synthesis of symbolic abstraction and numerical execution, *Cartan.jl* empowers researchers to develop PDE models that are simultaneously founded in differential geometry, algebraically consistent, and computationally expressive, opening new directions for scientific computing at the interface of geometry, algebra, and analysis.
+
+```
+ _________                __                  __________
+ \_   ___ \_____ ________/  |______    ____   \\       /
+ /    \  \/\__  \\_  __ \   __\__  \  /    \   \\     /
+ \     \____/ __ \|  | \/|  |  / __ \|   |  \   \\   /
+  \______  (____  /__|   |__| (____  /___|  /    \\ /
+         \/     \/                 \/     \/      \/
+```
+
+## [DirectSum.jl](https://github.com/chakravala/DirectSum.jl)
+
+*Abstract tangent bundle vector space type operations at compile-time*
+
+@@img-small [![DOI](https://zenodo.org/badge/169765288.svg)](https://zenodo.org/badge/latestdoi/169765288) @@
+
+This package is a work in progress providing the necessary tools to work with arbitrary `Manifold` elements specified with an encoding having optional origin, point at infinity, and tangent bundle parameter.
+Due to the parametric type system for the generating `TensorBundle`, the Julia compiler can fully preallocate and often cache values efficiently ahead of run-time.
+Although intended for use with the [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) package, `DirectSum` can be used independently.
+
+## [AbstractTensors.jl](https://github.com/chakravala/AbstractTensors.jl)
+
+*Tensor algebra abstract type interoperability with vector bundle parameter*
+
+@@img-small [![DOI](https://zenodo.org/badge/169811826.svg)](https://zenodo.org/badge/latestdoi/169811826) @@
+
+The `AbstractTensors` package is intended for universal interoperability of the abstract `TensorAlgebra` type system.
+All `TensorAlgebra{V}` subtypes have type parameter `V`, used to store a `TensorBundle` value obtained from [DirectSum.jl](https://github.com/chakravala/DirectSum.jl).
+
+For example, this is mainly used in [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) to define various `SubAlgebra`, `TensorGraded` and `TensorMixed` types, each with subtypes. Externalizing the abstract type helps extend the dispatch to other packages.
+By itself, this package does not impose any specifications or structure on the `TensorAlgebra{V}` subtypes and elements, aside from requiring `V` to be a `Manifold`.
+This means that different packages can create tensor types having a common underlying `TensorBundle` structure.
+
+@@img-small ![Dendriform.jl](/assets/dendriform.png) @@
 
 ## [Dendriform.jl](https://github.com/chakravala/Dendriform.jl)
 
@@ -71,6 +140,30 @@ More general problems for finite element boundary value problems are also enable
 
 @@img-small ![Reduce.jl](/assets/reduce.png) @@
 
+## [Reduce.jl](https://github.com/chakravala/Reduce.jl)
+
+*Symbolic parser generator for Julia language expressions using REDUCE algebra*
+
+@@img-small [![DOI](https://zenodo.org/badge/90334073.svg)](https://zenodo.org/badge/latestdoi/90334073) @@
+
+@@right [![GitHub stars](https://img.shields.io/github/stars/chakravala/Reduce.jl?style=social)](https://github.com/chakravala/Reduce.jl/stargazers)
+[![Docs Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://reduce.crucialflow.com/stable)
+[![Docs Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://reduce.crucialflow.com/dev)
+[![Join the chat at gitter](https://badges.gitter.im/Reduce-jl/Lobby.svg)](https://gitter.im/Reduce-jl/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) @@
+
+The premise behind Reduce.jl is based on the idea that `Symbol` and `Expr` types can be translated into computer algebra rewrite commands and then automatically parsed back into Julia ASTs, essentially extending the Julia language into a fully programable symbolic AST rewrite environment.
+
+REDUCE is a system for general algebraic computations of interest to mathematicians, scientists and engineers.
+Reduce.jl is an interface for applying symbolic manipulation on [Julia expressions](https://docs.julialang.org/en/latest/manual/metaprogramming) using [REDUCE](http://www.reduce-algebra.com)'s term rewrite system:
+
+The upstream REDUCE software created by Anthony C. Hearn is maintained by collaborators on [SourceForge](https://sourceforge.net/p/reduce-algebra/).
+
+This package is a heavily modifed version of Nathan Smith's [Maxima.jl](https://github.com/nsmith5/Maxima.jl) with many additional features.
+
+![chakravala](https://avatars0.githubusercontent.com/u/18372368?s=400&u=e882385da78bec442e576713ab49497e1627c418)
+
+
+
 ## [Fatou.jl](https://github.com/chakravala/Fatou.jl)
 
 *Fatou sets in Julia (Fractals, Newton basins, Mandelbrot)*
@@ -80,6 +173,7 @@ See [Explore Fatou sets & Fractals](/Fatou.jl) on here for detailed *examples*.
 
 Please share your favorite fractals as `Fatou` snippet in the [discussion thread](https://discourse.julialang.org/t/ann-fatou-jl-easily-share-julia-fractals)!
 
+<!--
 ## [Wilkinson.jl](https://github.com/chakravala/Wilkinson.jl)
 
 *Toolkit for studying numerical analysis and floating point algebra round-off*
@@ -127,3 +221,5 @@ Use the DropBox link to access the most up-to-date PDF, which is automatically u
 <iframe style="border: 0; width: 540px; height: 877px;" src="https://bandcamp.com/EmbeddedPlayer/album=2675505715/size=large/bgcol=333333/linkcol=4ec5ec/transparent=true/" seamless><a href="http://music.crucialflow.com/album/transient-phase">Transient Phase by Dream Scatter</a></iframe>
 <iframe style="border: 0; width: 540px; height: 877px;" src="https://bandcamp.com/EmbeddedPlayer/album=2136683033/size=large/bgcol=333333/linkcol=ffffff/transparent=true/" seamless><a href="http://music.crucialflow.com/album/spectral-radius">Spectral Radius by Dream Scatter</a></iframe>
 ~~~
+-->
+

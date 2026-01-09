@@ -342,8 +342,8 @@ $$ D_2(\epsilon) = \left\{z\in\mathbb{C}:\left|\,z - \left(e^{z} + 1\right) e^{-
 Orbit example (1):
 
 ```Julia
-juliafill("z*exp(1.5*(1-z^2/50))",∂=[0,15],x0=1,orbit=24) |> orbit
-juliafill("z*exp(1.5*(1-z^2/50))",∂=[0,15],x0=0.1,orbit=10,depth=3) |> orbit
+juliafill(:(z*exp(1.5*(1-z^2/50))),∂=[0,15],x0=1,orbit=24) |> orbit
+juliafill(:(z*exp(1.5*(1-z^2/50))),∂=[0,15],x0=0.1,orbit=10,depth=3) |> orbit
 ```
 
 ![/img/frac/o1-orbit.png](/img/frac/o1-orbit.png)
@@ -352,15 +352,15 @@ juliafill("z*exp(1.5*(1-z^2/50))",∂=[0,15],x0=0.1,orbit=10,depth=3) |> orbit
 Orbit example (2):
 
 ```Julia
-juliafill("z*exp(1.5*(1-z/50))",∂=[0,64],x0=1,orbit=10,depth=2) |> orbit
+juliafill(:(z*exp(1.5*(1-z/50))),∂=[0,64],x0=1,orbit=10,depth=2) |> orbit
 ```
 ![/img/frac/o2-orbit.png](/img/frac/o2-orbit.png)
 
 Orbit example (3):
 
 ```Julia
-juliafill("z^2-1",∂=[-2,2],x0=0,orbit=10,depth=5) |> orbit
-juliafill("z^2-1",∂=[-2,2],iter=true,n=800) |> fatou |> plot
+juliafill(:(z^2-1),∂=[-2,2],x0=0,orbit=10,depth=5) |> orbit
+juliafill(:(z^2-1),∂=[-2,2],iter=true,n=800) |> fatou |> plot
 ```
 
 ![/img/frac/o3-orbit.png](/img/frac/o3-orbit.png)
@@ -369,7 +369,7 @@ juliafill("z^2-1",∂=[-2,2],iter=true,n=800) |> fatou |> plot
 Orbit example (4):
 
 ```Julia
-juliafill("z^2+1.",∂=[-2,2],n=800,cmap="hsv") |> fatou |> plot
+juliafill(:(z^2+1.),∂=[-2,2],n=800,cmap="hsv") |> fatou |> plot
 ```
 
 ![/img/frac/o4-limit.png](/img/frac/o4-limit.png)
@@ -377,8 +377,8 @@ juliafill("z^2+1.",∂=[-2,2],n=800,cmap="hsv") |> fatou |> plot
 Orbit example (5):
 
 ```Julia
-juliafill("cos(z)",∂=[0,2],x0=1.7,orbit=17,depth=3) |> orbit
-juliafill("cos(z)",∂=[0.5,2],n=500) |> fatou |> plot
+juliafill(:(cos(z)),∂=[0,2],x0=1.7,orbit=17,depth=3) |> orbit
+juliafill(:(cos(z)),∂=[0.5,2],n=500) |> fatou |> plot
 ```
 
 ![/img/frac/o5-orbit.png](/img/frac/o5-orbit.png)
@@ -387,8 +387,8 @@ juliafill("cos(z)",∂=[0.5,2],n=500) |> fatou |> plot
 Orbit example (6):
 
 ```Julia
-juliafill("z^2-1",∂=[-2,2],x0=sqrt(2),orbit=10,depth=5) |> orbit
-juliafill("z^2-1",∂=[-2,2],cmap="hsv",n=800) |> fatou |> plot
+juliafill(:(z^2-1),∂=[-2,2],x0=sqrt(2),orbit=10,depth=5) |> orbit
+juliafill(:(z^2-1),∂=[-2,2],cmap="hsv",n=800) |> fatou |> plot
 ```
 
 ![/img/frac/o6-orbit.png](/img/frac/o6-orbit.png)
@@ -397,7 +397,7 @@ juliafill("z^2-1",∂=[-2,2],cmap="hsv",n=800) |> fatou |> plot
 Orbit example(7):
 
 ```Julia
-juliafill("sin(z)",∂=[0,2],n=700) |> fatou |> plot
+juliafill(:(sin(z)),∂=[0,2],n=700) |> fatou |> plot
 ```
 
 ![/img/frac/o7-limit.png](/img/frac/o7-limit.png)
@@ -405,9 +405,9 @@ juliafill("sin(z)",∂=[0,2],n=700) |> fatou |> plot
 Orbit example (8):
 
 ```Julia
-juliafill("z^2-z-4",∂=[-4,4],x0=0.99999999+sqrt(5),orbit=37,depth=3) |> orbit
-juliafill("z^2-z-4",∂=[-3,3],n=500,cmap="gist_earth") |> fatou |> plot
-newton("z^2-z-4",∂=[-4,0],n=700,cmap="RdGy",p=0.5) |> fatou |> plot
+juliafill(:(z^2-z-4),∂=[-4,4],x0=0.99999999+sqrt(5),orbit=37,depth=3) |> orbit
+juliafill(:(z^2-z-4),∂=[-3,3],n=500,cmap="gist_earth") |> fatou |> plot
+newton(:(z^2-z-4),∂=[-4,0],n=700,cmap="RdGy",p=0.5) |> fatou |> plot
 ```
 
 ![/img/frac/o8-orbit.png](/img/frac/o8-orbit.png)
@@ -417,8 +417,8 @@ newton("z^2-z-4",∂=[-4,0],n=700,cmap="RdGy",p=0.5) |> fatou |> plot
 Orbit example (9):
 
 ```Julia
-juliafill("(-3/2)*z^2+5z/2+1",∂=[-0.7,2.5],x0=0.001,orbit=37,depth=3) |> orbit
-juliafill("(-3/2)*z^2+5z/2+1",∂=[-0.7,2.5],n=800,iter=true) |> fatou |> plot
+juliafill(:((-3/2)*z^2+5z/2+1),∂=[-0.7,2.5],x0=0.001,orbit=37,depth=3) |> orbit
+juliafill(:((-3/2)*z^2+5z/2+1),∂=[-0.7,2.5],n=800,iter=true) |> fatou |> plot
 ```
 
 ![/img/frac/o9-orbit.png](/img/frac/o9-orbit.png)
@@ -427,8 +427,8 @@ juliafill("(-3/2)*z^2+5z/2+1",∂=[-0.7,2.5],n=800,iter=true) |> fatou |> plot
 Orbit example (10):
 
 ```Julia
-juliafill("z^2-2",∂=[-2.5,2.5],x0=0.01,orbit=100) |> orbit
-juliafill("z^2-2",∂=[-2.5,2.5],n=500,p=0.1,cmap="ocean") |> fatou |> plot
+juliafill(:(z^2-2),∂=[-2.5,2.5],x0=0.01,orbit=100) |> orbit
+juliafill(:(z^2-2),∂=[-2.5,2.5],n=500,p=0.1,cmap="ocean") |> fatou |> plot
 ```
 
 ![/img/frac/o10-orbit.png](/img/frac/o10-orbit.png)
@@ -437,8 +437,8 @@ juliafill("z^2-2",∂=[-2.5,2.5],n=500,p=0.1,cmap="ocean") |> fatou |> plot
 Orbit example (11):
 
 ```Julia
-juliafill("2z%1",∂=[0,1],x0=0.3,orbit=70,depth=3) |> orbit
-juliafill("2z%1",∂=[0,1],x0=1/9,orbit=70,depth=3) |> orbit
+juliafill(:(2z%1),∂=[0,1],x0=0.3,orbit=70,depth=3) |> orbit
+juliafill(:(2z%1),∂=[0,1],x0=1/9,orbit=70,depth=3) |> orbit
 ```
 
 ![/img/frac/o11-orbit-1.png](/img/frac/o11-orbit-1.png)
@@ -447,7 +447,7 @@ juliafill("2z%1",∂=[0,1],x0=1/9,orbit=70,depth=3) |> orbit
 Orbit example (12):
 
 ```Julia
-juliafill("z^3",∂=[0,2],n=500,cmap="ocean") |> fatou |> plot
+juliafill(:(z^3),∂=[0,2],n=500,cmap="ocean") |> fatou |> plot
 ```
 
 ![/img/frac/o12-limit.png](/img/frac/o12-limit.png)
@@ -455,7 +455,7 @@ juliafill("z^3",∂=[0,2],n=500,cmap="ocean") |> fatou |> plot
 Orbit example (13):
 
 ```Julia
-juliafill("sqrt(z)",∂=[-3.2,6.4],cmap="ocean",n=500) |> fatou |> plot
+juliafill(:(sqrt(z)),∂=[-3.2,6.4],cmap="ocean",n=500) |> fatou |> plot
 ```
 
 ![/img/frac/o13-limit.png](/img/frac/o13-limit.png)
@@ -464,7 +464,7 @@ juliafill("sqrt(z)",∂=[-3.2,6.4],cmap="ocean",n=500) |> fatou |> plot
 Orbit example (14):
 
 ```Julia
-juliafill("z^2+1",∂=[-2.5,2.5],n=500,cmap="nipy_spectral") |> fatou |> plot
+juliafill(:(z^2+1),∂=[-2.5,2.5],n=500,cmap="nipy_spectral") |> fatou |> plot
 ```
 
 ![/img/frac/o14-limit.png](/img/frac/o14-limit.png)
@@ -472,15 +472,15 @@ juliafill("z^2+1",∂=[-2.5,2.5],n=500,cmap="nipy_spectral") |> fatou |> plot
 Orbit example (15):
 
 ```Julia
-juliafill("z^2-2",∂=[-2.5,2.5],n=500,cmap="nipy_spectral") |> fatou |> plot
+juliafill(:(z^2-2),∂=[-2.5,2.5],n=500,cmap="nipy_spectral") |> fatou |> plot
 ```
 ![/img/frac/o15-limit.png](/img/frac/o15-limit.png)
 
 Orbit example (16):
 
 ```Julia
-juliafill("sin(2z)",∂=[-0.5pi,pi],x0=1.5,orbit=17,depth=4) |> orbit
-juliafill("sin(2z)",∂=[-0.35pi,0.7pi],n=800,cmap="nipy_spectral") |> fatou |> plot
+juliafill(:(sin(2z)),∂=[-0.5pi,pi],x0=1.5,orbit=17,depth=4) |> orbit
+juliafill(:(sin(2z)),∂=[-0.35pi,0.7pi],n=800,cmap="nipy_spectral") |> fatou |> plot
 ```
 
 ![/img/frac/o16-orbit.png](/img/frac/o16-orbit.png)
@@ -489,7 +489,7 @@ juliafill("sin(2z)",∂=[-0.35pi,0.7pi],n=800,cmap="nipy_spectral") |> fatou |> 
 Orbit example (17):
 
 ```Julia
-juliafill("3z+2",∂=[-pi,pi],n=500) |> fatou |> plot
+juliafill(:(3z+2),∂=[-pi,pi],n=500) |> fatou |> plot
 ```
 
 ![/img/frac/o17-limit.png](/img/frac/o17-limit.png)
