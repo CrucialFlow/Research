@@ -1,0 +1,4 @@
+Sitemap: https://crucialflow.com/sitemap.xml
+
+User-agent: *
+Disallow:

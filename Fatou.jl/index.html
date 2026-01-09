@@ -32,20 +32,22 @@
 	  <img src="/img/CFR-Desktop-1080-Compresssed.jpg">
     </div>
     <nav class="sidebar-nav">
-      <a class="sidebar-nav-item " href="/">Metabasis</a>
-	  <a class="sidebar-nav-item" href="https://music.crucialflow.com">Dream Scatter</a>
-	  <a class="sidebar-nav-item" href="https://grassmann.crucialflow.com">Grassmann.jl</a>
-	  <a class="sidebar-nav-item" href="https://geophysics.crucialflow.com/dev">Geophysics.jl</a>
-	  <a class="sidebar-nav-item" href="https://reduce.crucialflow.com">Reduce.jl</a>
-	  <a class="sidebar-nav-item" href="/connect">Connect</a>
+      <a class="sidebar-nav-item " href="/">Crucial Flow</a>
+	  <!--<a class="sidebar-nav-item" href="https://music.crucialflow.com">Dream Scatter</a>-->
+	  <a class="sidebar-nav-item" href="https://units.crucialflow.com">UnitSystems.jl</a>
+	  <a class="sidebar-nav-item" href="https://grassmann.crucialflow.com/dev">Grassmann.jl</a>
+      <a class="sidebar-nav-item" href="https://cartan.crucialflow.com">Cartan.jl</a>
+	  <a class="sidebar-nav-item" href="https://reduce.crucialflow.com/stable">Reduce.jl</a>
+      <a class="sidebar-nav-item active" href="/Fatou.jl">Fatou.jl</a>
+	  <!--<a class="sidebar-nav-item" href="/connect">Connect</a>-->
 	  <a class="sidebar-nav-item" href="https://github.com/chakravala">git: chakravala</a>
-	  <details>
-		<summary><a class="sidebar-nav-more " href="/research">Research</a></summary>
+	  <!--<details>
+		<summary><a class="sidebar-nav-more {{ispage research.html}}active{{end}}" href="/research">Research</a></summary>
 		<blockquote>
-		  <a class="sidebar-nav-item " href="/Wilkinson.jl">Wilkinson.jl</a>
-		  <a class="sidebar-nav-item active" href="/Fatou.jl">Fatou.jl</a>
+		  <a class="sidebar-nav-item {{ispage Wilkinson.jl/*}}active{{end}}" href="/Wilkinson.jl">Wilkinson.jl</a>
+		  <a class="sidebar-nav-item {{ispage Fatou.jl/*}}active{{end}}" href="/Fatou.jl">Fatou.jl</a>
 		</blockquote>
-	  </details>
+	  </details>-->
     </nav>
 	<img src="/img/IMG-20131218-00767-extension-wallpaper-compressed.jpg">
     <p>&copy; Dream Scatter</p>
@@ -55,7 +57,7 @@
 <!-- Content appended here -->
 <div class="franklin-content"><h1 id="explore_fatou_sets_fractals"><a href="#explore_fatou_sets_fractals" class="header-anchor">Explore Fatou sets &amp; fractals</a></h1>
 <p>Julia package for Fatou sets. Install using <code>Pkg.add&#40;&quot;Fatou&quot;&#41;</code> in Julia. See <a href="https://github.com/chakravala/Fatou.jl">https://github.com/chakravala/Fatou.jl</a> for source code. This package provides: <code>fatou</code>, <code>juliafill</code>, <code>mandelbrot</code>, <code>newton</code>, <code>basin</code>, <code>plot</code>, and <code>orbit</code>; along with various internal functionality using <code>Reduce</code> and Julia expressions to help compute <code>Fatou.FilledSet</code> efficiently. Full documentation is included. The <code>fatou</code> function can be applied to a <code>Fatou.Define</code> object to produce a <code>Fatou.FilledSet</code>, which can then be passed as an argument to the <code>plot</code> function of <code>PyPlot</code>. Creation of <code>Fatou.Define</code> objects is done via passing a function expression &#40;in variables <code>z</code>, <code>c</code>&#41; and optional keyword arguments to <code>juliafill</code>, <code>mandelbrot</code>, and <code>newton</code>.</p>
-<div class="franklin-toc"><ol><li><a href="#explore_fatou_sets_fractals">Explore Fatou sets &amp; fractals</a><ol><li><a href="#background">Background</a></li><li><a href="#example_details_plotting">Example details &amp; plotting</a><ol><li><a href="#generalized_newton_basin_fractals">Generalized Newton basin fractals</a></li><li><a href="#more_orbit_examples">More orbit examples</a></li></ol></li></ol></li></ol></div>
+<div class="franklin-toc"><ol><li><a href="#explore_fatou_sets_fractals">Explore Fatou sets &amp; fractals</a><ol><li><a href="#background">Background</a></li><li><a href="#example_details_plotting">Example details &amp; plotting</a><ol><li><a href="#generalized_newton_basin_fractals">Generalized Newton basin fractals</a></li></ol></li><li><a href="#more_orbit_examples">More orbit examples</a></li></ol></li></ol></div>
 <h2 id="background"><a href="#background" class="header-anchor">Background</a></h2>
 <p>This package enables users of Julia lang to easily generate, explore, and share fractals of Julia, Mandelbrot, and Newton type. The name Fatou comes from the mathematician after whom the Fatou sets are named. Note that the Julia language is not named after the mathematician Julia after whom the Julia sets are named. This is a mere coincidence.</p>
 <p><strong>Definition</strong> <em>&#40;Julia set&#41;</em>: For any holomorphic function on a complex plane, the boundary of the set of points whose result diverges when function is iteratively evaluated at points.</p>
@@ -221,69 +223,69 @@ basin&#40;nf,2&#41;</code></pre>
 <p><img src="/img/frac/nf17-iter.png" alt="/img/frac/nf17-iter.png" /> <img src="/img/frac/nf17-orbit.png" alt="/img/frac/nf17-orbit.png" /></p>
 <h3 id="more_orbit_examples"><a href="#more_orbit_examples" class="header-anchor">More orbit examples</a></h3>
 <p>Orbit example &#40;1&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z*exp&#40;1.5*&#40;1-z^2/50&#41;&#41;&quot;,∂&#61;&#91;0,15&#93;,x0&#61;1,orbit&#61;24&#41; |&gt; orbit
-juliafill&#40;&quot;z*exp&#40;1.5*&#40;1-z^2/50&#41;&#41;&quot;,∂&#61;&#91;0,15&#93;,x0&#61;0.1,orbit&#61;10,depth&#61;3&#41; |&gt; orbit</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z*exp&#40;1.5*&#40;1-z^2/50&#41;&#41;&#41;,∂&#61;&#91;0,15&#93;,x0&#61;1,orbit&#61;24&#41; |&gt; orbit
+juliafill&#40;:&#40;z*exp&#40;1.5*&#40;1-z^2/50&#41;&#41;&#41;,∂&#61;&#91;0,15&#93;,x0&#61;0.1,orbit&#61;10,depth&#61;3&#41; |&gt; orbit</code></pre>
 <p><img src="/img/frac/o1-orbit.png" alt="/img/frac/o1-orbit.png" /> <img src="/img/frac/o1-orbit2.png" alt="/img/frac/o1-orbit2.png" /></p>
 <p>Orbit example &#40;2&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z*exp&#40;1.5*&#40;1-z/50&#41;&#41;&quot;,∂&#61;&#91;0,64&#93;,x0&#61;1,orbit&#61;10,depth&#61;2&#41; |&gt; orbit</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z*exp&#40;1.5*&#40;1-z/50&#41;&#41;&#41;,∂&#61;&#91;0,64&#93;,x0&#61;1,orbit&#61;10,depth&#61;2&#41; |&gt; orbit</code></pre>
 <p><img src="/img/frac/o2-orbit.png" alt="/img/frac/o2-orbit.png" /></p>
 <p>Orbit example &#40;3&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2-1&quot;,∂&#61;&#91;-2,2&#93;,x0&#61;0,orbit&#61;10,depth&#61;5&#41; |&gt; orbit
-juliafill&#40;&quot;z^2-1&quot;,∂&#61;&#91;-2,2&#93;,iter&#61;true,n&#61;800&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2-1&#41;,∂&#61;&#91;-2,2&#93;,x0&#61;0,orbit&#61;10,depth&#61;5&#41; |&gt; orbit
+juliafill&#40;:&#40;z^2-1&#41;,∂&#61;&#91;-2,2&#93;,iter&#61;true,n&#61;800&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o3-orbit.png" alt="/img/frac/o3-orbit.png" /> <img src="/img/frac/o3-iter.png" alt="/img/frac/o3-iter.png" /></p>
 <p>Orbit example &#40;4&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2&#43;1.&quot;,∂&#61;&#91;-2,2&#93;,n&#61;800,cmap&#61;&quot;hsv&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2&#43;1.&#41;,∂&#61;&#91;-2,2&#93;,n&#61;800,cmap&#61;&quot;hsv&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o4-limit.png" alt="/img/frac/o4-limit.png" /></p>
 <p>Orbit example &#40;5&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;cos&#40;z&#41;&quot;,∂&#61;&#91;0,2&#93;,x0&#61;1.7,orbit&#61;17,depth&#61;3&#41; |&gt; orbit
-juliafill&#40;&quot;cos&#40;z&#41;&quot;,∂&#61;&#91;0.5,2&#93;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;cos&#40;z&#41;&#41;,∂&#61;&#91;0,2&#93;,x0&#61;1.7,orbit&#61;17,depth&#61;3&#41; |&gt; orbit
+juliafill&#40;:&#40;cos&#40;z&#41;&#41;,∂&#61;&#91;0.5,2&#93;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o5-orbit.png" alt="/img/frac/o5-orbit.png" /> <img src="/img/frac/o5-limit.png" alt="/img/frac/o5-limit.png" /></p>
 <p>Orbit example &#40;6&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2-1&quot;,∂&#61;&#91;-2,2&#93;,x0&#61;sqrt&#40;2&#41;,orbit&#61;10,depth&#61;5&#41; |&gt; orbit
-juliafill&#40;&quot;z^2-1&quot;,∂&#61;&#91;-2,2&#93;,cmap&#61;&quot;hsv&quot;,n&#61;800&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2-1&#41;,∂&#61;&#91;-2,2&#93;,x0&#61;sqrt&#40;2&#41;,orbit&#61;10,depth&#61;5&#41; |&gt; orbit
+juliafill&#40;:&#40;z^2-1&#41;,∂&#61;&#91;-2,2&#93;,cmap&#61;&quot;hsv&quot;,n&#61;800&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o6-orbit.png" alt="/img/frac/o6-orbit.png" /> <img src="/img/frac/o6-limit.png" alt="/img/frac/o6-limit.png" /></p>
 <p>Orbit example&#40;7&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;sin&#40;z&#41;&quot;,∂&#61;&#91;0,2&#93;,n&#61;700&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;sin&#40;z&#41;&#41;,∂&#61;&#91;0,2&#93;,n&#61;700&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o7-limit.png" alt="/img/frac/o7-limit.png" /></p>
 <p>Orbit example &#40;8&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2-z-4&quot;,∂&#61;&#91;-4,4&#93;,x0&#61;0.99999999&#43;sqrt&#40;5&#41;,orbit&#61;37,depth&#61;3&#41; |&gt; orbit
-juliafill&#40;&quot;z^2-z-4&quot;,∂&#61;&#91;-3,3&#93;,n&#61;500,cmap&#61;&quot;gist_earth&quot;&#41; |&gt; fatou |&gt; plot
-newton&#40;&quot;z^2-z-4&quot;,∂&#61;&#91;-4,0&#93;,n&#61;700,cmap&#61;&quot;RdGy&quot;,p&#61;0.5&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2-z-4&#41;,∂&#61;&#91;-4,4&#93;,x0&#61;0.99999999&#43;sqrt&#40;5&#41;,orbit&#61;37,depth&#61;3&#41; |&gt; orbit
+juliafill&#40;:&#40;z^2-z-4&#41;,∂&#61;&#91;-3,3&#93;,n&#61;500,cmap&#61;&quot;gist_earth&quot;&#41; |&gt; fatou |&gt; plot
+newton&#40;:&#40;z^2-z-4&#41;,∂&#61;&#91;-4,0&#93;,n&#61;700,cmap&#61;&quot;RdGy&quot;,p&#61;0.5&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o8-orbit.png" alt="/img/frac/o8-orbit.png" /> <img src="/img/frac/o8-limit.png" alt="/img/frac/o8-limit.png" /> <img src="/img/frac/o8-roots.png" alt="/img/frac/o8-roots.png" /></p>
 <p>Orbit example &#40;9&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;&#40;-3/2&#41;*z^2&#43;5z/2&#43;1&quot;,∂&#61;&#91;-0.7,2.5&#93;,x0&#61;0.001,orbit&#61;37,depth&#61;3&#41; |&gt; orbit
-juliafill&#40;&quot;&#40;-3/2&#41;*z^2&#43;5z/2&#43;1&quot;,∂&#61;&#91;-0.7,2.5&#93;,n&#61;800,iter&#61;true&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;&#40;-3/2&#41;*z^2&#43;5z/2&#43;1&#41;,∂&#61;&#91;-0.7,2.5&#93;,x0&#61;0.001,orbit&#61;37,depth&#61;3&#41; |&gt; orbit
+juliafill&#40;:&#40;&#40;-3/2&#41;*z^2&#43;5z/2&#43;1&#41;,∂&#61;&#91;-0.7,2.5&#93;,n&#61;800,iter&#61;true&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o9-orbit.png" alt="/img/frac/o9-orbit.png" /> <img src="/img/frac/o9-iter.png" alt="/img/frac/o9-iter.png" /></p>
 <p>Orbit example &#40;10&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2-2&quot;,∂&#61;&#91;-2.5,2.5&#93;,x0&#61;0.01,orbit&#61;100&#41; |&gt; orbit
-juliafill&#40;&quot;z^2-2&quot;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,p&#61;0.1,cmap&#61;&quot;ocean&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2-2&#41;,∂&#61;&#91;-2.5,2.5&#93;,x0&#61;0.01,orbit&#61;100&#41; |&gt; orbit
+juliafill&#40;:&#40;z^2-2&#41;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,p&#61;0.1,cmap&#61;&quot;ocean&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o10-orbit.png" alt="/img/frac/o10-orbit.png" /> <img src="/img/frac/o10-limit.png" alt="/img/frac/o10-limit.png" /></p>
 <p>Orbit example &#40;11&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;2z&#37;1&quot;,∂&#61;&#91;0,1&#93;,x0&#61;0.3,orbit&#61;70,depth&#61;3&#41; |&gt; orbit
-juliafill&#40;&quot;2z&#37;1&quot;,∂&#61;&#91;0,1&#93;,x0&#61;1/9,orbit&#61;70,depth&#61;3&#41; |&gt; orbit</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;2z&#37;1&#41;,∂&#61;&#91;0,1&#93;,x0&#61;0.3,orbit&#61;70,depth&#61;3&#41; |&gt; orbit
+juliafill&#40;:&#40;2z&#37;1&#41;,∂&#61;&#91;0,1&#93;,x0&#61;1/9,orbit&#61;70,depth&#61;3&#41; |&gt; orbit</code></pre>
 <p><img src="/img/frac/o11-orbit-1.png" alt="/img/frac/o11-orbit-1.png" /> <img src="/img/frac/o11-orbit-2.png" alt="/img/frac/o11-orbit-2.png" /></p>
 <p>Orbit example &#40;12&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^3&quot;,∂&#61;&#91;0,2&#93;,n&#61;500,cmap&#61;&quot;ocean&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^3&#41;,∂&#61;&#91;0,2&#93;,n&#61;500,cmap&#61;&quot;ocean&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o12-limit.png" alt="/img/frac/o12-limit.png" /></p>
 <p>Orbit example &#40;13&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;sqrt&#40;z&#41;&quot;,∂&#61;&#91;-3.2,6.4&#93;,cmap&#61;&quot;ocean&quot;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;sqrt&#40;z&#41;&#41;,∂&#61;&#91;-3.2,6.4&#93;,cmap&#61;&quot;ocean&quot;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o13-limit.png" alt="/img/frac/o13-limit.png" /></p>
 <p>Orbit example &#40;14&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2&#43;1&quot;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2&#43;1&#41;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o14-limit.png" alt="/img/frac/o14-limit.png" /></p>
 <p>Orbit example &#40;15&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;z^2-2&quot;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;z^2-2&#41;,∂&#61;&#91;-2.5,2.5&#93;,n&#61;500,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o15-limit.png" alt="/img/frac/o15-limit.png" /></p>
 <p>Orbit example &#40;16&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;sin&#40;2z&#41;&quot;,∂&#61;&#91;-0.5pi,pi&#93;,x0&#61;1.5,orbit&#61;17,depth&#61;4&#41; |&gt; orbit
-juliafill&#40;&quot;sin&#40;2z&#41;&quot;,∂&#61;&#91;-0.35pi,0.7pi&#93;,n&#61;800,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;sin&#40;2z&#41;&#41;,∂&#61;&#91;-0.5pi,pi&#93;,x0&#61;1.5,orbit&#61;17,depth&#61;4&#41; |&gt; orbit
+juliafill&#40;:&#40;sin&#40;2z&#41;&#41;,∂&#61;&#91;-0.35pi,0.7pi&#93;,n&#61;800,cmap&#61;&quot;nipy_spectral&quot;&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o16-orbit.png" alt="/img/frac/o16-orbit.png" /> <img src="/img/frac/o16-limit.png" alt="/img/frac/o16-limit.png" /></p>
 <p>Orbit example &#40;17&#41;:</p>
-<pre><code class="language-Julia">juliafill&#40;&quot;3z&#43;2&quot;,∂&#61;&#91;-pi,pi&#93;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
+<pre><code class="language-Julia">juliafill&#40;:&#40;3z&#43;2&#41;,∂&#61;&#91;-pi,pi&#93;,n&#61;500&#41; |&gt; fatou |&gt; plot</code></pre>
 <p><img src="/img/frac/o17-limit.png" alt="/img/frac/o17-limit.png" /></p>
 <div class="page-foot">
   <div class="copyright">
-	  &copy; Dream Scatter. Modified: May 16, 2020 (<a href="https://github.com/CrucialFlow/Research/commits">git history</a>). Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>.
+	  &copy; Dream Scatter. Modified: January 09, 2026 (<a href="https://github.com/CrucialFlow/Research/commits">git history</a>). Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
